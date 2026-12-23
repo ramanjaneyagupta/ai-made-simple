@@ -6,13 +6,13 @@ from fastmcp import FastMCP
 mcp = FastMCP("orders")                  # ~ @SpringBootApplication
 
 
-@mcp.tool                                # ~ @PostMapping: an action the AI can call
+@mcp.tool                                # ~ a controller method the AI calls
 def order_status(order_id: str) -> str:
     """Get the current status of an order by its id."""
     return "Order " + order_id + " is SHIPPED"
 
 
-@mcp.resource("orders://refund-policy")  # ~ @GetMapping: read-only data at a URI
+@mcp.resource("orders://refund-policy")  # ~ a Spring Resource: read-only, by URI
 def refund_policy() -> str:
     return "Refunds are allowed within 30 days."
 
