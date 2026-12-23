@@ -17,7 +17,7 @@ This folder has the **same small server in Python and in Java**, so you can comp
 | Tool description | Javadoc, but the **AI** reads it | — |
 | Listing tools | Swagger UI: "here's what I can do" | — |
 | Host (Claude Desktop, IDE) | The browser | — |
-| MCP client | A Feign client inside the host | — |
+| MCP client | A `RestTemplate` inside the host: makes the calls for it | — |
 
 ## 1. Tool: a method the AI can call
 

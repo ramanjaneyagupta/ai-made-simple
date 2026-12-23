@@ -1,6 +1,6 @@
 # Talks to an MCP server the same way an AI app (the "host") does:
 # 1. ask what the server offers, 2. call a tool, read a resource, get a prompt.
-# Spring Boot picture: this is the Feign client; the server is the controller.
+# Spring Boot picture: this is the RestTemplate; the server is the controller.
 #
 #   python try_it.py        -> talks to server.py (Python)
 #   python try_it.py java   -> talks to java/target/orders-mcp-1.0.jar (Java)
