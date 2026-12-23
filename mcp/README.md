@@ -6,6 +6,8 @@
 Build an MCP server once, and AI apps like Claude, Cursor or VS Code can all use it.
 This folder has the **same small server in Python and in Java**, so you can compare them line by line.
 
+LinkedIn article: [MCP for Java Developers: A Spring Boot Mental Map](https://www.linkedin.com/pulse/mcp-java-developers-spring-boot-mental-map-pasumarthi-xkblc/)
+
 ## The mental map
 
 | MCP | Spring Boot idea you already know | Who decides to use it |
